@@ -1,6 +1,6 @@
 [Home][home]
  * [Authentication API][authentication-api]
-     * [Request an Access Token|Request an Access Token]
+     * [[Request an Access Token|Request an Access Token]]
  * [Study List][study-list]
      * [[Get a list of studies|Study List]]
      * [[Get metadata for a study|Study Metadata]]
