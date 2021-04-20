@@ -1,20 +1,20 @@
 [Home][home]
  * [Authentication API][authentication-api]
-     * [Request an Access Token][Request-an-Access-Token]
+     * [Request an Access Token|Request an Access Token]
  * [Study List][study-list]
-     * [Get a list of studies][Study-List]
-     * [Get metadata for a study][Study-Metadata]
+     * [Get a list of studies|Study List]
+     * [Get metadata for a study|Study Metadata]
  * [Studies/Series Favorites][Studies-Series-Favorites]
      * [[Mark a study as favorite|Study Favorites]]
      * [[Mark a seriesas favorite|Series Favorites]]
      * [[Remove a study of favorite|Study Remove Favorites]]
      * [[Remove a series of favorite|Series Remove Favorites]]
  * [Working with the Inbox][working-with-the-inbox]
-     * [Give a user access to a study (send)][Send-Study]
-     * [Give a user access to a specific series (send)][Send-Series]
-     * [Give a user access to a specific series (self appropriate)][Self-Appropriate-Series]
-     * [Remove a study from the Inbox][Delete-Study]
-     * [Remove a specific series from the Inbox][Delete-Series]
+     * [Give a user access to a study (send)|Send Study]
+     * [Give a user access to a specific series (send)|Send Series]
+     * [Give a user access to a specific series (self appropriate)|Self Appropriate Series]
+     * [Remove a study from the Inbox|Delete Study]
+     * [Remove a specific series from the Inbox|Delete Series]
      * [[Post study comment|Post a comment about a study]]
      * [[Get study comments|Get comments about a study]]
  * [DICOMweb Capability Tokens][dicomweb-capability-tokens]
@@ -67,16 +67,8 @@
 [home]: https://github.com/OsiriX-Foundation/kheops/wiki
 [Studies-Series-Favorites]: https://github.com/OsiriX-Foundation/kheops/wiki#studiesseries-favorites
 [authentication-api]: https://github.com/OsiriX-Foundation/kheops/wiki#authentication-api
-[Request-an-Access-Token]: https://github.com/OsiriX-Foundation/kheops/wiki/Request-an-Access-Token
 [study-list]: https://github.com/OsiriX-Foundation/kheops/wiki#study-list
-[Study-List]: https://github.com/OsiriX-Foundation/kheops/wiki/Study-List
-[Study-Metadata]: https://github.com/OsiriX-Foundation/kheops/wiki/Study-Metadata
 [working-with-the-inbox]: https://github.com/OsiriX-Foundation/kheops/wiki#working-with-the-inbox
-[Send-Study]: https://github.com/OsiriX-Foundation/kheops/wiki/Send-Study
-[Send-Series]: https://github.com/OsiriX-Foundation/kheops/wiki/Send-Series
-[Self-Appropriate-Series]: https://github.com/OsiriX-Foundation/kheops/wiki/Self-Appropriate-Series
-[Delete-Study]: https://github.com/OsiriX-Foundation/kheops/wiki/Delete-Study
-[Delete-Series]: https://github.com/OsiriX-Foundation/kheops/wiki/Delete-Series
 [dicomweb-capability-tokens]: https://github.com/OsiriX-Foundation/kheops/wiki#dicomweb-capability-tokens
 [webhooks]: https://github.com/OsiriX-Foundation/kheops/wiki#webhooks
 [working-with-albums]: https://github.com/OsiriX-Foundation/kheops/wiki#working-with-albums
