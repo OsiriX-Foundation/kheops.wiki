@@ -176,7 +176,7 @@ Albums are groups of series.
 * [[Remove a series|Remove a series]] : `DELETE /studies/{StudyInstanceUID}/series/{SeriesInstanceUID}/albums/{album_id}` <br>
 *Requires an Access Token with admin access to the album or with write permission.*
 
-* Retrieve studies using the study list resource. [here](https://github.com/OsiriX-Foundation/KheopsAuthorization/wiki#study-list)
+* Retrieve studies using the study list resource. [here](https://github.com/OsiriX-Foundation/kheops/wiki#study-list)
 
 * [[Add a user|Add a User]] : `PUT /albums/{album_id}/users/{user}` <br>
 *Requires an Access Token with admin access to the album or with "addUser" permission.*
