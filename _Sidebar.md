@@ -64,21 +64,21 @@
      * [[Test a report provider uri|Test a report provider uri]]
 
 
-[home]: https://github.com/OsiriX-Foundation/KheopsAuthorization/wiki
-[Studies-Series-Favorites]: https://github.com/OsiriX-Foundation/KheopsAuthorization/wiki#studiesseries-favorites
-[authentication-api]: https://github.com/OsiriX-Foundation/KheopsAuthorization/wiki#authentication-api
-[Request-an-Access-Token]: https://github.com/OsiriX-Foundation/KheopsAuthorization/wiki/Request-an-Access-Token
-[study-list]: https://github.com/OsiriX-Foundation/KheopsAuthorization/wiki#study-list
-[Study-List]: https://github.com/OsiriX-Foundation/KheopsAuthorization/wiki/Study-List
-[Study-Metadata]: https://github.com/OsiriX-Foundation/KheopsAuthorization/wiki/Study-Metadata
-[working-with-the-inbox]: https://github.com/OsiriX-Foundation/KheopsAuthorization/wiki#working-with-the-inbox
-[Send-Study]: https://github.com/OsiriX-Foundation/KheopsAuthorization/wiki/Send-Study
-[Send-Series]: https://github.com/OsiriX-Foundation/KheopsAuthorization/wiki/Send-Series
-[Self-Appropriate-Series]: https://github.com/OsiriX-Foundation/KheopsAuthorization/wiki/Self-Appropriate-Series
-[Delete-Study]: https://github.com/OsiriX-Foundation/KheopsAuthorization/wiki/Delete-Study
-[Delete-Series]: https://github.com/OsiriX-Foundation/KheopsAuthorization/wiki/Delete-Series
-[dicomweb-capability-tokens]: https://github.com/OsiriX-Foundation/KheopsAuthorization/wiki#dicomweb-capability-tokens
-[webhooks]: https://github.com/OsiriX-Foundation/KheopsAuthorization/wiki#webhooks
-[working-with-albums]: https://github.com/OsiriX-Foundation/KheopsAuthorization/wiki#working-with-albums
-[others]: https://github.com/OsiriX-Foundation/KheopsAuthorization/wiki#others
-[report-providers]: https://github.com/OsiriX-Foundation/KheopsAuthorization/wiki#report-providers
+[home]: https://github.com/OsiriX-Foundation/kheops/wiki
+[Studies-Series-Favorites]: https://github.com/OsiriX-Foundation/kheops/wiki#studiesseries-favorites
+[authentication-api]: https://github.com/OsiriX-Foundation/kheops/wiki#authentication-api
+[Request-an-Access-Token]: https://github.com/OsiriX-Foundation/kheops/wiki/Request-an-Access-Token
+[study-list]: https://github.com/OsiriX-Foundation/kheops/wiki#study-list
+[Study-List]: https://github.com/OsiriX-Foundation/kheops/wiki/Study-List
+[Study-Metadata]: https://github.com/OsiriX-Foundation/kheops/wiki/Study-Metadata
+[working-with-the-inbox]: https://github.com/OsiriX-Foundation/kheops/wiki#working-with-the-inbox
+[Send-Study]: https://github.com/OsiriX-Foundation/kheops/wiki/Send-Study
+[Send-Series]: https://github.com/OsiriX-Foundation/kheops/wiki/Send-Series
+[Self-Appropriate-Series]: https://github.com/OsiriX-Foundation/kheops/wiki/Self-Appropriate-Series
+[Delete-Study]: https://github.com/OsiriX-Foundation/kheops/wiki/Delete-Study
+[Delete-Series]: https://github.com/OsiriX-Foundation/kheops/wiki/Delete-Series
+[dicomweb-capability-tokens]: https://github.com/OsiriX-Foundation/kheops/wiki#dicomweb-capability-tokens
+[webhooks]: https://github.com/OsiriX-Foundation/kheops/wiki#webhooks
+[working-with-albums]: https://github.com/OsiriX-Foundation/kheops/wiki#working-with-albums
+[others]: https://github.com/OsiriX-Foundation/kheops/wiki#others
+[report-providers]: https://github.com/OsiriX-Foundation/kheops/wiki#report-providers
