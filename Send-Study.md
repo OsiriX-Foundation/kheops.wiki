@@ -9,7 +9,7 @@ This resource can be used by a user that has access to at least one series of th
 
 **URL Parameters**
 
-* `album={album_pk}` (Optional)
+* `album={album_id}` (Optional)
 * `inbox=true` (Optional)<br>
 
 Use **only one** of these two parameters for specify the source of the study
