@@ -8,8 +8,9 @@ Used to get a list of capabilities token for a given user.
 
 **URL Parameters**
 
-* `valid={boolean}` (Optionnal) default value : false
+* `valid={boolean}` (Optionnal) default value : false = show all token and only valid token if true
 * `album={albumID}` (Optionnal) Show all the capabilities token for an album
+* `user={sub or email}` (Optionnal) filter by created by
 * `limit={limit}` (Optionnal)
 * `offset={offset}` (Optionnal)
 
