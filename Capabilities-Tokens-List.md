@@ -55,7 +55,7 @@ The results are sort by `issued_at_time` descending
             "email": "user@domain.com",
             "sub": "c2fd0b66-dac4-4b98-9341-d4f3b303bd4e",
             "name": "user name"
-        }
+        },
         "revoked_by": {
             "email": "user@domain.com",
             "sub": "c2fd0b66-dac4-4b98-9341-d4f3b303bd4e",
