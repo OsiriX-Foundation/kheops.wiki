@@ -38,7 +38,7 @@ If the token was found.
         "email": "user@domain.com",
         "sub": "c2fd0b66-dac4-4b98-9341-d4f3b303bd4e",
         "name": "user name"
-    }
+    },
 ```
 or
 ```json
