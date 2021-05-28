@@ -34,12 +34,12 @@ If the token was revokedsuccessfully.
         "email": "user@domain.com",
         "name": "user name",
         "sub": "3685d976-f1d6-443c-95d4-95ee4b749878"
-   }
-   "revoked_by":     {
+    }
+    "revoked_by":     {
         "email": "user@domain.com",
         "name": "user name",
         "sub": "3685d976-f1d6-443c-95d4-95ee4b749878"
-   }
+    }
 ```
 or
 ```json
