@@ -6,7 +6,7 @@
      * [[Get metadata for a study|Study Metadata]]
  * [Studies/Series Favorites][Studies-Series-Favorites]
      * [[Mark a study as favorite|Study Favorites]]
-     * [[Mark a seriesas favorite|Series Favorites]]
+     * [[Mark a series as favorite|Series Favorites]]
      * [[Remove a study of favorite|Study Remove Favorites]]
      * [[Remove a series of favorite|Series Remove Favorites]]
  * [Working with the Inbox][working-with-the-inbox]
