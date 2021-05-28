@@ -1,3 +1,5 @@
+Used to get informations about a capability token
+
 **URL** : `/capabilities/{capability_id}`
 
 **Method** : `GET`
