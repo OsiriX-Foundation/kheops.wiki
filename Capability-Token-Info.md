@@ -21,7 +21,8 @@ If the token was found.
     "last_use": "2018-11-12T13:23:46.156Z",
     "expiration_time": "2019-01-22T14:20:59.734Z",
     "revoked": false,
-    "title": "Bearer"
+    "title": "a title",
+    "token_type": "Bearer"
 ```
 ```json
     "scope_type": "album",
