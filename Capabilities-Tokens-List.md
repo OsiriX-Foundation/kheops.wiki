@@ -54,8 +54,12 @@ The results are sort by `issued_at_time` descending
         "created_by": {
             "email": "user@domain.com",
             "sub": "c2fd0b66-dac4-4b98-9341-d4f3b303bd4e",
-            "last_name": "user last name",
-            "first_name": "user first name"
+            "name": "user name"
+        }
+        "revoked_by": {
+            "email": "user@domain.com",
+            "sub": "c2fd0b66-dac4-4b98-9341-d4f3b303bd4e",
+            "name": "user name"
         }
     },
     {...}
