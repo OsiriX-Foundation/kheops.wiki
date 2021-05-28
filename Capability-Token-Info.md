@@ -34,6 +34,11 @@ If the token was found.
     "write_permission": false,
     "download_permission": true,
     "appropriate_permission": false,
+    "created_by": {
+        "email": "user@domain.com",
+        "sub": "c2fd0b66-dac4-4b98-9341-d4f3b303bd4e",
+        "name": "user name"
+    }
 ```
 or
 ```json
