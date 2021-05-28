@@ -30,6 +30,16 @@ If the token was revokedsuccessfully.
 ```json
     "scope_type": "album",
     "scope_album": "qs78F5Cd2X"
+    "created_by":     {
+        "email": "user@domain.com",
+        "name": "user name",
+        "sub": "3685d976-f1d6-443c-95d4-95ee4b749878"
+   }
+   "revoked_by":     {
+        "email": "user@domain.com",
+        "name": "user name",
+        "sub": "3685d976-f1d6-443c-95d4-95ee4b749878"
+   }
 ```
 or
 ```json
