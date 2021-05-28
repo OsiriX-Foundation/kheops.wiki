@@ -1,6 +1,3 @@
-This resource can be used just with a capability token (no more authorization needed)
-
-
 **URL** : `/capabilities/{capability_id}`
 
 **Method** : `GET`
