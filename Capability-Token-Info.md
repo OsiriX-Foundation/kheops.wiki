@@ -29,7 +29,7 @@ If the token was found.
     "album": {
         "id": "hx7S6Q2nv0",
         "name": "The album name"
-    }
+    },
     "read_permission": true,
     "write_permission": false,
     "download_permission": true,
