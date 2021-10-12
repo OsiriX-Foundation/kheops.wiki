@@ -6,6 +6,12 @@ Removes a study from the user's *Inbox* by relinquishes access to all series in 
 
 **Auth Required** : Requires an Access Token with the user as the sub claim.
 
+**Headers**
+
+* The following headers `Admin-Action` and `Admin-Password` can be used simultaneously, if the study is to be permanently deleted.
+* `Admin-Action` : `permanent` (Optional)
+* `Admin-Password` : `[PASSWORD]` (Optional)
+
 **Success Response**
 
 If the bearer token has user as the *sub*.
