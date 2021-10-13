@@ -8,7 +8,7 @@ Relinquishes access to the specified series.
 
 **Auth Required** : Requires an Access Token with the user as the sub claim.
 
-**Headers** (optional)
+**Headers** (Optional)
 
 * The following headers `Admin-Action` and `Admin-Password` can be used simultaneously, if the series is to be permanently deleted.
 * `Admin-Action` : `permanent`
